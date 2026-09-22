@@ -1,0 +1,43 @@
+body {
+    front-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color #222;
+    padding: 40px;
+}
+
+.filters {
+    margin-top: 30px;
+    margin-bottom: 30px
+}
+
+.filters button {
+    padding: 10px 16px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-box {
+    margin-bottom: 30px;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 10px;
+    border: 3px solid #ccc;
+    border-radius: 6px;
+}
+
+#tool-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tool-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #ddd;
+}
